@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scientific Calc</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator">
+    <div class="display">
+      <span id="expression"></span>
+      <input type="text" id="result" readonly value="0">
+    </div>
+
+    <div class="controls">
+      <button id="deg-rad">DEG</button>
+      <button onclick="memory('MC')">MC</button>
+      <button onclick="memory('MR')">MR</button>
+      <button onclick="memory('M+')">M+</button>
+      <button onclick="memory('M-')">M-</button>
+    </div>
+
+    <div class="buttons">
+      <button onclick="clearAll()" class="op">AC</button>
+      <button onclick="clearEntry()" class="op">C</button>
+      <button onclick="append('%')" class="op">%</button>
+      <button onclick="append('/')" class="op">÷</button>
+
+      <button onclick="append('7')">7</button>
+      <button onclick="append('8')">8</button>
+      <button onclick="append('9')">9</button>
+      <button onclick="append('*')" class="op">×</button>
+
+      <button onclick="append('4')">4</button>
+      <button onclick="append('5')">5</button>
+      <button onclick="append('6')">6</button>
+      <button onclick="append('-')" class="op">−</button>
+
+      <button onclick="append('1')">1</button>
+      <button onclick="append('2')">2</button>
+      <button onclick="append('3')">3</button>
+      <button onclick="append('+')" class="op">+</button>
+
+      <button onclick="append('0')" class="zero">0</button>
+      <button onclick="append('.')">.</button>
+      <button onclick="calculate()" class="equals">=</button>
+
+      <!-- Scientific -->
+      <button onclick="sciFunction('sin')">sin</button>
+      <button onclick="sciFunction('cos')">cos</button>
+      <button onclick="sciFunction('tan')">tan</button>
+      <button onclick="sciFunction('asin')">asin</button>
+      <button onclick="sciFunction('acos')">acos</button>
+      <button onclick="sciFunction('atan')">atan</button>
+      <button onclick="sciFunction('log')">log</button>
+      <button onclick="sciFunction('ln')">ln</button>
+      <button onclick="sciFunction('sqrt')">√</button>
+      <button onclick="sciFunction('square')">x²</button>
+      <button onclick="sciFunction('pow')">xʸ</button>
+      <button onclick="sciFunction('fact')">n!</button>
+      <button onclick="append('Math.PI')">π</button>
+      <button onclick="append('Math.E')">e</button>
+      <button onclick="append('&')">AND</button>
+      <button onclick="append('|')">OR</button>
+      <button onclick="append('^')">XOR</button>
+      <button onclick="append('~')">NOT</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
